@@ -37,5 +37,3 @@ A web-based Car Showroom Management System developed using Bolt AI to manage sho
 ![Showroom Interface](Screenshots/Screenshot%20%28130%29.png)
 
 ![Database Management](Screenshots/Screenshot%20%28131%29.png)
-
-![Final Project Preview](Screenshots/Screenshot%20%28149%29.png)
