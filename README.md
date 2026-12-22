@@ -37,3 +37,13 @@ A web-based Car Showroom Management System developed using Bolt AI to manage sho
 ![Showroom Interface](Screenshots/Screenshot%20%28130%29.png)
 
 ![Database Management](Screenshots/Screenshot%20%28131%29.png)
+
+# Main Focus
+
+- Managing car showroom inventory and vehicle details.
+- Storing and managing customer information.
+- Maintaining car brand, model, and pricing records.
+- Managing customer purchases and sales transactions.
+- Providing efficient database management using DBMS.
+- Reducing manual record-keeping through a computerized system.
+- Ensuring organized and easy access to showroom data.
