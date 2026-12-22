@@ -1,6 +1,8 @@
 # Car Showroom Management System
 
-A web-based Car Showroom Management System developed using Bolt AI to manage showroom operations and vehicle records efficiently. The application provides an organized platform to manage car details, brands, customer information, and pricing.
+A web-based Car Showroom Management System developed using Bolt AI to manage showroom operations and vehicle records efficiently. 
+
+The application provides an organized platform to manage car details, brands, customer information, and pricing.
 
 # Features
 
